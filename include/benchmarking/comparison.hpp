@@ -45,6 +45,8 @@ inline double speedup(double baseline, double candidate) {
 }
 
 //! Compute a geometric mean of positive finite ratios.
+//! @details For normalized benchmark ratios, the geometric mean avoids the
+//! aggregation problem discussed by Fleming and Wallace \cite FlemingWallace1986.
 //! @throws std::invalid_argument for empty or invalid input.
 inline double geometric_mean(const std::vector<double>& ratios) {
     if (ratios.empty())

@@ -87,6 +87,7 @@ inline std::string_view report_time_suffix(ReportTimeUnit unit) {
 
 //! Own statistics rows and render configurable adaptive-width summary tables.
 //! Formatting is separate from timing.
+//! \ingroup BenchmarkingSubModule
 class Report {
   public:
     //! Construct a named report with a selected ordered set of statistic columns.

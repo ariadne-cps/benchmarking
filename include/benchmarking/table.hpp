@@ -81,6 +81,7 @@ struct TableOptions {
 // A generic table for benchmark measurements AND cross-implementation
 // comparisons. Values are formatted before computing column widths.
 //! Render newline-free textual cells with widths chosen from formatted content.
+//! \ingroup BenchmarkingSubModule
 class Table {
   public:
     //! Create a table; validate column count, group indices and separator characters.

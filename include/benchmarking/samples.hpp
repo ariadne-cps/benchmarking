@@ -36,6 +36,7 @@
 namespace Ariadne::Benchmarking {
 
 //! Own an ordered collection of measured or normalized nanosecond timings.
+//! \ingroup BenchmarkingSubModule
 class Samples {
   public:
     //! Append a finite, nonnegative duration in nanoseconds.

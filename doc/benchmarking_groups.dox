@@ -1,0 +1,8 @@
+/** \defgroup BenchmarkingSubModule Benchmarking
+ *  \brief Reusable performance measurement, comparison and reporting tools.
+ *  \details Provides timing boundaries, samples, descriptive statistics,
+ *  calibration, typed parameter matrices, N-way comparisons, configurable
+ *  reports and dynamic-width tables. It supplies facilities for measuring
+ *  code owned by consumer repositories; benchmark workloads and oracles
+ *  remain with those consumers.
+ */

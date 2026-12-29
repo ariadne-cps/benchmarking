@@ -135,6 +135,7 @@ inline std::string quote_if_needed(const std::string& text) {
 } // namespace detail
 
 //! Polymorphic non-owning interface for one named experiment axis.
+//! \ingroup BenchmarkingSubModule
 class ParameterBase {
   public:
     //! Construct an axis with a name and command-line help description.
@@ -219,6 +220,7 @@ class Parameter final : public ParameterBase {
 };
 
 //! One concrete combination of parameter positions with a one-based ordinal.
+//! \ingroup BenchmarkingSubModule
 class Configuration {
   public:
     //! Capture axis references and selected indices for this configuration.
@@ -275,6 +277,7 @@ class Configuration {
 // so even a large Cartesian product is never materialized in memory.
 //! Lazily iterate a Cartesian product of non-owned typed parameter axes.
 //! The last axis varies fastest; an empty matrix denotes one configuration.
+//! \ingroup BenchmarkingSubModule
 class Matrix {
   public:
     //! Register a uniquely named live axis without taking ownership.

@@ -40,9 +40,14 @@
 
 namespace Ariadne::Benchmarking {
 
+//! \ingroup BenchmarkingSubModule
 //! Store minimum, maximum, median, mean, median absolute deviation (MAD),
 //! nearest-rank p95, count and n-1 sample variance and standard deviation.
 //! Timing statistics are nanoseconds; variance is nanoseconds squared.
+//! The MAD is the unscaled median of absolute deviations from the sample
+//! median \cite LeysEtAl2013; no normal-consistency factor is applied.
+//! The p95 uses the nearest-rank empirical quantile convention; sample
+//! quantile definitions vary between packages \cite HyndmanFan1996.
 struct Statistics {
     double median;
     double mean;
@@ -68,7 +73,7 @@ inline double median_of_sorted(const std::vector<double>& sorted) {
                               : sorted[m - 1u] / 2.0 + sorted[m] / 2.0;
 }
 
-//! Calculate descriptive statistics using Welford's variance recurrence.
+//! Calculate descriptive statistics using Welford's variance recurrence \cite Welford1962.
 //! @throws std::invalid_argument if there are no samples.
 inline Statistics summarize(const Samples& samples) {
     if (samples.size() == 0u)

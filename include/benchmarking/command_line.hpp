@@ -90,6 +90,7 @@ inline List<String> arguments(int argc, const char* argv[]) {
 }
 
 //! Support global --summary and --warmups alongside logging settings.
+//! \ingroup BenchmarkingSubModule
 class CommandLine : public LoggingCommandLineInterface {
   public:
     //! Initialize the logger and register benchmark-specific CLI parsers.

@@ -72,6 +72,7 @@ struct ComparisonReportDefinition {
 // different columns, grouping, metrics and aggregation levels. The definitions
 // never influence which measurements are executed or retained.
 //! Render any number of views over the same retained measurements.
+//! \ingroup BenchmarkingSubModule
 class ComparisonReports {
   public:
     //! Add a view, rejecting missing names or columns and duplicates.

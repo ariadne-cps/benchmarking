@@ -102,6 +102,7 @@ struct AggregateRow {
 // same (configuration ordinal, operation) keys as the reference.
 //! Own completed statistics and enforce identical operation/configuration keys across implementations.
 //! Configuration ordinals identify cases even when displayed parameter values repeat.
+//! \ingroup BenchmarkingSubModule
 class ComparisonResults {
   public:
     //! Register a nonempty, unique implementation name.

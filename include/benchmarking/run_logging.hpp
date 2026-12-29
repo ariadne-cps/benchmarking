@@ -42,6 +42,7 @@ namespace Ariadne::Benchmarking {
 //! Choose logging detail based on the number of configurations.
 //! With a matrix: configuration/execution/measurement use levels 2/3/4.
 //! With one configuration: execution/measurement use levels 2/3.
+//! \ingroup BenchmarkingSubModule
 class RunLog {
   public:
     //! Select the verbosity depth based on whether a matrix is in use.

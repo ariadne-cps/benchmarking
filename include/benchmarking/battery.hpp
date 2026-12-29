@@ -52,6 +52,7 @@ namespace Ariadne::Benchmarking {
 template<class... Implementations>
 //! Execute the same templated workload separately for each concrete implementation.
 //! The record callback registers prepare, operation, verify and normalization for named operations.
+//! \ingroup BenchmarkingSubModule
 class ComparisonBattery {
     static_assert(sizeof...(Implementations) > 0u,
                   "a battery needs at least one implementation");

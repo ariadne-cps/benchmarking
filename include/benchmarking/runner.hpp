@@ -53,6 +53,7 @@ namespace Ariadne::Benchmarking {
 // Stateful operations can therefore restore their input before each round.
 //! Run preparation, timed operation and verification for every round.
 //! Warm-ups run and are validated but are omitted from the resulting Samples.
+//! \ingroup BenchmarkingSubModule
 class Runner {
   public:
     //! Initialize warm-up policy from CLI and configure matrix-aware logging.
